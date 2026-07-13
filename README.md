@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js Learning Journey - Part 2
 
-## Getting Started
+This repository documents the second part of my journey learning **Next.js**. Today, I focused on understanding the fundamentals of the App Router by following the official Next.js documentation and experimenting with examples.
 
-First, run the development server:
+## 📚 Topics Covered
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. **Pages and Layouts**
+   - Creating pages with `page.tsx`
+   - Shared layouts using `layout.tsx`
+   - Understanding nested layouts
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Routing**
+   - File-based routing in the App Router
+   - Static routes
+   - Navigation between pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Dynamic Segments**
+   - Dynamic routes using `[id]`
+   - Catch-all routes using `[...slug]`
+   - Optional catch-all routes using `[[...slug]]`
+   - Accessing dynamic route parameters
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Route Props**
+   - Using `params` and `searchParams`
+   - Understanding `PageProps` and `LayoutProps`
+   - Accessing route parameters with TypeScript
 
-## Learn More
+## 🎯 Goal
 
-To learn more about Next.js, take a look at the following resources:
+The goal of this learning session was to build a solid understanding of how routing works in Next.js and how dynamic routes and route props are used to create flexible, scalable applications.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Learning Source:** Official Next.js Documentation
